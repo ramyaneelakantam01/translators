@@ -1,0 +1,27 @@
+.loader1{
+    width:2px;
+    height:10px;
+    border-radius:1pt;
+    background-color: black;
+    margin:2px;
+    animation-name: identifier;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}
+.container{
+    background-color: lightpink;
+    display:flex;
+    flex-wrap:wrap;
+    width:100px;
+    height:100px;
+    justify-content:center;
+    align-items:center;
+}
+@keyframes identifier {
+   from{
+    transform: scaleY(1);
+   }
+    to{
+     transform: scaleY(2);
+    } 
+}
